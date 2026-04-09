@@ -1,0 +1,18 @@
+# Runtime data — never commit customer notes or audio
+notes.db
+audio/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Whisper model cache
+~/.cache/whisper/
+
+# OS
+.DS_Store
+Thumbs.db
